@@ -1,0 +1,40 @@
+// DM Environment file for Chaos Realm.dme.
+// All manual changes should be made outside the BEGIN_ and END_ blocks.
+// New source code should be placed in .dm files: choose File/New --> Code File.
+
+// BEGIN_INTERNALS
+// END_INTERNALS
+// BEGIN_FILE_DIR
+#define FILE_DIR .
+// END_FILE_DIR
+
+// BEGIN_PREFERENCES
+// END_PREFERENCES
+
+// BEGIN_INCLUDE
+#include "ban.dm"
+#include "battle system.dm"
+#include "Chaos Realm.dm"
+#include "custom item.dm"
+#include "custom.dm"
+#include "damage.dm"
+#include "dragonballs.dm"
+#include "GM.dm"
+#include "guild.dm"
+#include "guildtrans.dm"
+#include "Host.dm"
+#include "Icons.dm"
+#include "logs.dm"
+#include "mobs.dm"
+#include "newcharhandling.dm"
+#include "objs.dm"
+#include "objsave.dm"
+#include "police.dm"
+#include "skills.dm"
+#include "Smart AI.dm"
+#include "smissle.dm"
+#include "turfcont.dm"
+#include "turfs.dm"
+#include "map.dmp"
+// END_INCLUDE
+
